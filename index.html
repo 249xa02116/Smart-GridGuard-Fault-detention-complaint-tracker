@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GridGuard AI | SHAIK MOHAMMED NOUMAN</title>
+
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <h1>⚡ GridGuard AI</h1>
+
+        <p>
+            Smart Electricity Complaint & Monitoring System
+        </p>
+
+        <!-- Complaint Form -->
+        <div class="form-box">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Name">
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Enter Location">
+
+            <select id="issue">
+
+                <option value="">
+                    Select Issue Type
+                </option>
+
+                <option>
+                    Power Outage
+                </option>
+
+                <option>
+                    Low Voltage
+                </option>
+
+                <option>
+                    High Voltage
+                </option>
+
+                <option>
+                    Transformer Fault
+                </option>
+
+            </select>
+
+            <textarea
+                id="description"
+                placeholder="Describe the issue">
+            </textarea>
+
+            <button onclick="submitComplaint()">
+                Submit Complaint
+            </button>
+
+        </div>
+
+        <!-- Dashboard -->
+        <h2>📊 Complaint Dashboard</h2>
+
+        <h3>
+            Total Complaints:
+            <span id="count">0</span>
+        </h3>
+
+        <!-- Statistics -->
+        <div class="stats">
+
+            <h3>
+                ⚡ Active Complaints
+            </h3>
+
+            <h3>
+                📍 Location Tracking
+            </h3>
+
+            <h3>
+                🤖 AI Categorization
+            </h3>
+
+        </div>
+
+        <!-- Map Section -->
+        <h2>📍 Complaint Map</h2>
+
+        <div id="map"></div>
+
+        <!-- Complaint Cards -->
+        <h2>📋 Complaint Records</h2>
+
+        <div id="complaints"></div>
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <h3>⚡ GridGuard AI</h3>
+
+            <p>
+                Developed By:
+                <strong>SHAIK MOHAMMED NOUMAN</strong>
+            </p>
+
+            <p>
+                Electrical & Electronics Engineering
+            </p>
+
+            <p>
+                © 2026 All Rights Reserved
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
